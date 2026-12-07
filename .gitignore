@@ -1,8 +1,8 @@
 # Build
 **/*.exe
-bin/
+/bin/
 
-# venv
+# Vendor
 **/vendor/
 
 # Log
@@ -29,8 +29,11 @@ bin/
 **/*__pycache__/
 **/*.pytest_cache/
 
-# Node
-**/node_modules/
-
-# Env
+# Env & Secrets
 **/*.env
+**/*.env.*
+!**/*.env.example
+**/session.json
+
+# Exported data
+**/*.csv
